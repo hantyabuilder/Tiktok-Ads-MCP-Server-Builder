@@ -1,0 +1,6 @@
+{
+  "name": "TikTokAds MCP Server Builder & Chat Sandbox",
+  "description": "Workspace chat-first berbasis AI untuk menghasilkan kode sumber proyek Model Context Protocol (MCP) Server TikTok Marketing API v1.3+ (Python FastMCP & TypeScript SDK) sekaligus menguji simulasi audit performa video iklan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
